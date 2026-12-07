@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151119">
+    <meta name="description" data-text-content="text.meta.description" content="Gimmie Filjy – my socials, posts, and ways to get in touch. All in one place.">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" data-text-content="text.meta.shareTitle" content="Gimmie Filjy – all my links">
+    <meta property="og:description" data-text-content="text.meta.shareDescription" content="My socials and everything important in one place.">
+    <title data-text="text.meta.title">Gimmie Filjy – all my links</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <style>
+      .page-loader{position:fixed;inset:0;z-index:20;display:grid;place-items:center;visibility:hidden;opacity:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,#30213c 0%,#151119 62%);transition:opacity .24s,visibility .24s}
+      .is-loading{overflow:hidden;background:#151119}
+      .is-loading .site-shell{visibility:hidden}
+      .is-loading .page-loader{visibility:visible;opacity:1;pointer-events:auto}
+      .loader-grid{
+        --symbol-size:34px;
+        position:relative;
+        display:grid;
+        grid-template:repeat(2,minmax(0,1fr)) / repeat(2,minmax(0,1fr));
+        width:clamp(146px,42vw,174px);
+        aspect-ratio:1;
+        color:#e6c9ff;
+      }
+      .loader-grid::before,.loader-grid::after{content:"";position:absolute;pointer-events:none}
+      .loader-grid::before{inset:5px auto 5px 50%;width:1px;transform:translateX(-50%);background:linear-gradient(transparent,#c28af179,transparent)}
+      .loader-grid::after{inset:50% 5px auto;height:1px;transform:translateY(-50%);background:linear-gradient(90deg,transparent,#c28af179,transparent)}
+      .loader-symbol{display:grid;place-items:center}
+      .loader-japanese{font:600 calc(var(--symbol-size) * .56)/1 "Yu Gothic UI",Meiryo,"Noto Sans CJK JP",sans-serif;letter-spacing:.04em}
+      .loader-symbol svg{display:block;height:auto}
+      .loader-face{width:calc(var(--symbol-size) * .76)}
+      .loader-code{width:calc(var(--symbol-size) * 1.36)}
+      .loader-sakura{width:var(--symbol-size)}
+      @media(min-width:761px){
+        .loader-grid{--symbol-size:clamp(49px,4vw,60px);width:clamp(248px,19vw,312px)}
+      }
+      .is-loading .loader-symbol{animation:loader-pulse 1.85s ease-in-out infinite}
+      .is-loading .loader-symbol:nth-child(2){animation-delay:-1.61s}
+      .is-loading .loader-symbol:nth-child(3){animation-delay:-1.37s}
+      .is-loading .loader-symbol:nth-child(4){animation-delay:-1.13s}
+      @keyframes loader-pulse{0%,55%,100%{opacity:.43;filter:none}24%{opacity:1;filter:drop-shadow(0 0 9px #c28af1ae)}}
+      .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+      @media(prefers-reduced-motion:reduce){.page-loader,.is-loading .loader-symbol{animation:none;transition:none}}
+    </style>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="sakura.css">
+    <script src="assets/qr/qrcode.js" defer></script>
+    <script src="script.js" defer onerror="loaderMinimum.then(endLoading)"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <g id="profile-face">
+        <circle cx="69" cy="116" r="23"/>
+        <circle cx="69" cy="294" r="23"/>
+        <path d="M141 98C143 50 179 17 228 17c54 0 91 33 91 80 0 29-18 52-44 65 30 10 48 35 48 70 0 49-36 85-93 85-52 0-90-31-92-80h37c2 31 23 50 54 50 34 0 57-22 57-55s-23-52-57-52h-31v-31h30c32 0 54-19 54-50 0-33-21-51-53-51-29 0-48 18-52 50Z"/>
+      </g>
+      <path id="code-mark" d="m17 12-8 8 8 8m26-16 8 8-8 8M35 7 25 33"/>
+    </defs></svg>
+    <div class="page-loader" role="status">
+      <span class="sr-only" lang="en">Loading page…</span>
+      <div class="loader-grid" aria-hidden="true">
+        <span class="loader-symbol"><span class="loader-japanese" lang="ja">日本語</span></span>
+        <span class="loader-symbol">
+          <svg class="loader-face" viewBox="36 8 298 318" fill="currentColor" aria-hidden="true">
+            <use href="#profile-face"/>
+          </svg>
+        </span>
+        <span class="loader-symbol">
+          <svg class="loader-code" viewBox="0 0 60 40" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <use href="#code-mark"/>
+          </svg>
+        </span>
+        <span class="loader-symbol">
+          <svg class="loader-sakura" viewBox="0 -2 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <defs><path id="sakura-petal" d="M24 22c-5-4-7-12-2-17l2 3 2-3c5 5 3 13-2 17Z"/></defs>
+            <use href="#sakura-petal"/>
+            <use href="#sakura-petal" transform="rotate(72 24 24)"/>
+            <use href="#sakura-petal" transform="rotate(144 24 24)"/>
+            <use href="#sakura-petal" transform="rotate(216 24 24)"/>
+            <use href="#sakura-petal" transform="rotate(288 24 24)"/>
+            <circle cx="24" cy="24" r="1.5" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+      </div>
+    </div>
+    <script>
+      document.documentElement.classList.add("is-loading");
+      const loaderMinimum = new Promise((resolve) => {
+        requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(resolve, 2000)));
+      });
+      function endLoading() {
+        document.documentElement.classList.remove("is-loading");
+      }
+    </script>
+    <div class="site-scenery" aria-hidden="true">
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+      <span class="sakura-petal"></span>
+    </div>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="wordmark" href="#profile" aria-label="Go to Gimmie Filjy’s profile" data-text-aria-label="text.header.profileLink"><span>G</span><span class="wordmark-accent">.</span></a>
+        <span class="header-note" data-text="text.header.note">PERSONAL SPACE</span>
+        <div class="header-actions">
+          <div class="language-picker" id="language-picker" hidden>
+            <button class="language-trigger" id="site-language" type="button" aria-label="Page language" data-text-aria-label="text.header.languageLabel" aria-expanded="false" aria-controls="language-options">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
+              <span id="language-label" aria-hidden="true">EN</span>
+              <svg class="language-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg>
+            </button>
+            <ul class="language-options" id="language-options" aria-label="Page language" data-text-aria-label="text.header.languageLabel" hidden>
+              <li><button type="button" data-language="auto" data-text="text.header.languageAuto" aria-pressed="false">Browser language</button></li>
+              <li><button type="button" data-language="ru" lang="ru" data-short="RU" aria-pressed="false">Русский</button></li>
+              <li><button type="button" data-language="en" lang="en" data-short="EN" aria-pressed="false">English</button></li>
+              <li><button type="button" data-language="zh-Hans" lang="zh-Hans" data-short="简中" aria-pressed="false">简体中文</button></li>
+              <li><button type="button" data-language="ja" lang="ja" data-short="日本語" aria-pressed="false">日本語</button></li>
+            </ul>
+          </div>
+          <button class="icon-button share-button" type="button" hidden aria-label="Share this page" title="Share this page" data-text-aria-label="text.share.button" data-text-title="text.share.button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></svg>
+          </button>
+        </div>
+        <div class="header-ornament" aria-hidden="true">
+          <span class="header-lantern"><span class="lantern-paper"></span></span>
+        </div>
+      </header>
+
+      <main class="main-layout" id="profile">
+        <section class="profile" aria-labelledby="profile-name">
+          <div class="profile-cover">
+            <img class="profile-image" src="assets/mainImg.jpg" alt="">
+            <div class="cover-topline"><span>GIMMIE FILJY</span><span data-text="text.cover.note">PERSONAL SPACE</span></div>
+            <div class="cover-caption"><span data-text="text.cover.caption">A LITTLE MORE.
+A LITTLE CLOSER.</span><span class="accent-mark" aria-hidden="true"><svg class="code-mark" viewBox="4 3 52 34" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#code-mark"/></svg></span></div>
+          </div>
+          <div class="profile-details">
+            <p class="profile-handle">@Gi2mie</p>
+            <h1 id="profile-name"><span id="profile-name-text">Gimmie Filjy</span><span class="name-dot">.</span></h1>
+            <p class="profile-bio" data-text="bio">A little more about me.<br>Glad you stopped by.</p>
+            <div class="profile-signature"><span class="signature-line"></span><span data-text="text.profile.signature">“Welcome”</span></div>
+          </div>
+        </section>
+
+        <section class="links-section" aria-labelledby="links-heading">
+          <div class="section-intro">
+            <p class="eyebrow"><span class="accent-mark" aria-hidden="true"><svg class="code-mark" viewBox="4 3 52 34" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#code-mark"/></svg></span><span data-text="text.links.eyebrow">LET’S KEEP IN TOUCH</span></p>
+            <h2 id="links-heading"><span data-text="text.links.heading">All my links.</span><span class="links-heading-accent" data-text="text.links.headingAccent">In one place.</span></h2>
+            <p class="intro-copy" data-text="intro">Socials, posts, and a little about me.<br>Pick where to find me.</p>
+          </div>
+          <div class="link-tabs" id="link-tabs" role="tablist" aria-label="Link sections" data-text-aria-label="text.links.tabsLabel" hidden>
+            <button class="link-tab" id="social-tab" type="button" role="tab" aria-controls="social-panel" aria-selected="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.8 7.2 6.2 15.8m7-8.6 4.6 8.6M7.5 18h9"/></svg>
+              <span data-text="text.links.socialTab">Socials</span>
+            </button>
+            <button class="link-tab" id="projects-tab" type="button" role="tab" aria-controls="projects-panel" aria-selected="false" tabindex="-1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m9 10-2 2 2 2m6-4 2 2-2 2m-2-5-2 6"/></svg>
+              <span data-text="text.links.projectsTab">Projects</span>
+            </button>
+          </div>
+          <div class="link-panels">
+            <div id="social-panel">
+              <nav class="profile-links" id="profile-links" aria-label="My profiles" data-text-aria-label="text.links.navigationLabel">
+                <a class="link-card featured" href="https://t.me/Gi2mie" target="_blank" rel="noopener noreferrer">
+                  <span class="link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.4 3.6 18 20.1c-.2 1-1 1.2-1.8.7l-5.1-3.8-2.5 2.5c-.3.3-.5.5-1 .5l.4-5.2L17.5 6c.4-.4-.1-.6-.6-.3L5.2 13.1.2 11.5c-1-.3-1-1 .2-1.5L20 2.4c.9-.4 1.7.2 1.4 1.2Z" fill="currentColor" transform="translate(1 0) scale(.95)"/></svg></span>
+                  <span class="link-text">
+                    <span class="link-label" data-text="cards.telegram.label">START HERE</span>
+                    <span class="link-title">Telegram</span>
+                    <span class="link-description" data-text="cards.telegram.description">Ideas, suggestions, or just a hello.</span>
+                  </span>
+                  <span class="featured-decoration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.4 3.6 18 20.1c-.2 1-1 1.2-1.8.7l-5.1-3.8-2.5 2.5c-.3.3-.5.5-1 .5l.4-5.2L17.5 6c.4-.4-.1-.6-.6-.3L5.2 13.1.2 11.5c-1-.3-1-1 .2-1.5L20 2.4c.9-.4 1.7.2 1.4 1.2Z" fill="currentColor" transform="translate(1 0) scale(.95)"/></svg></span>
+                </a>
+                <a class="link-card" href="https://x.com/Gi2mie" target="_blank" rel="noopener noreferrer">
+                  <span class="link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 3 16 18h-4L0 3h4Zm-1 18L20 3h2L5 21H3Z" fill="currentColor" transform="translate(1)"/></svg></span>
+                  <span class="link-text">
+                    <span class="link-title">X</span>
+                    <span class="link-description" data-text="cards.x.description">Short thoughts and observations.</span>
+                  </span>
+                </a>
+                <a class="link-card" href="https://github.com/Gi2mie" target="_blank" rel="noopener noreferrer">
+                  <span class="link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.5-6-3m12 6v-3.3a2.9 2.9 0 0 0-.8-2.2c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 7a4.4 4.4 0 0 0-.1-3.4S17.3 3.3 15 5a12.5 12.5 0 0 0-6 0c-2.3-1.7-3.3-1.4-3.3-1.4A4.4 4.4 0 0 0 5.6 7a4.7 4.7 0 0 0-1.3 3.5c0 4.7 2.8 5.7 5.5 6a2.9 2.9 0 0 0-.8 2.2V22"/></svg></span>
+                  <span class="link-text">
+                    <span class="link-title">GitHub</span>
+                    <span class="link-description" data-text="cards.github.description">My projects and code.</span>
+                  </span>
+                </a>
+              </nav>
+            </div>
+            <div id="projects-panel">
+              <noscript><h3>Projects</h3></noscript>
+              <div class="profile-links" id="project-links">
+                <a class="link-card featured link-card--veil" href="https://github.com/Gi2mie/Veil" target="_blank" rel="noopener noreferrer">
+                  <span class="link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+                  <span class="link-text">
+                    <span class="link-label" data-text="cards.veil.label">ANDROID</span>
+                    <span class="veil-heading"><span class="link-title"><span lang="en">Veil</span> <span class="veil-tagline" data-text="cards.veil.tagline">– Connect on your terms.</span></span></span>
+                    <span class="link-description" data-text="cards.veil.description">Routes TCP traffic from selected apps and websites through Tor.</span>
+                  </span>
+                  <img class="featured-decoration featured-artwork" src="assets/veil-logo.webp" alt="">
+                </a>
+              </div>
+            </div>
+            <section class="contact-section" aria-labelledby="contact-heading">
+              <div><h3 id="contact-heading" data-text="contact.title">Something to discuss?</h3><p data-text="contact.description">For proposals and collaborations.</p></div>
+              <a class="contact-button" id="contact-button" href="https://mail.google.com/mail/u/0/?to=gimmiefiljy@gmail.com&amp;su=Subject&amp;body=Message&amp;tf=cm" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m4 7 8 6 8-6"/></svg><span data-text="contact.label">Get in touch</span></a>
+            </section>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer"><span>© 2026 Gimmie Filjy</span><span><span data-text="text.footer.note">Thanks for being here</span><span class="accent-mark" aria-hidden="true"><svg class="code-mark" viewBox="4 3 52 34" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#code-mark"/></svg></span></span></footer>
+    </div>
+    <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
+      <div class="dialog-heading"><h2 id="share-title" data-text="text.share.title">Share this page</h2><button class="icon-button" id="close-share" type="button" aria-label="Close" data-text-aria-label="text.share.close"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+      <svg class="share-qr" id="share-qr" role="img" aria-label="QR code for this page" data-text-aria-label="text.share.qrLabel" shape-rendering="crispEdges" hidden>
+        <rect width="100%" height="100%" fill="white"/>
+        <path fill="#151119"/>
+      </svg>
+      <div class="share-link" id="share-link" hidden>
+        <label class="sr-only" for="share-url" data-text="text.share.addressLabel">Page address</label>
+        <input id="share-url" type="text" readonly spellcheck="false">
+        <button class="copy-button" id="copy-link" type="button" aria-label="Copy link" title="Copy link" data-text-aria-label="text.share.copy" data-text-title="text.share.copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v8a2 2 0 0 0 2 2"/></svg>
+        </button>
+      </div>
+      <p class="share-note" id="share-note" hidden></p>
+      <p class="share-status" id="share-status" role="status"></p>
+    </dialog>
+    <script type="application/json" id="page-translations">
+      {
+        "en": {
+          "text.meta.description": "Gimmie Filjy – my socials, posts, and ways to get in touch. All in one place.",
+          "text.meta.shareTitle": "Gimmie Filjy – all my links",
+          "text.meta.shareDescription": "My socials and everything important in one place.",
+          "text.meta.title": "Gimmie Filjy – all my links",
+          "text.header.profileLink": "Go to Gimmie Filjy’s profile",
+          "text.header.note": "PERSONAL SPACE",
+          "text.header.languageLabel": "Page language",
+          "text.header.languageAuto": "Browser language",
+          "text.share.button": "Share this page",
+          "text.cover.note": "PERSONAL SPACE",
+          "text.cover.caption": "A LITTLE MORE.\nA LITTLE CLOSER.",
+          "bio": "A little more about me.\nGlad you stopped by.",
+          "text.profile.signature": "“Welcome”",
+          "text.links.eyebrow": "LET’S KEEP IN TOUCH",
+          "text.links.heading": "All my links.",
+          "text.links.headingAccent": "In one place.",
+          "intro": "Socials, posts, and a little about me.\nPick where to find me.",
+          "text.links.tabsLabel": "Link sections",
+          "text.links.socialTab": "Socials",
+          "text.links.projectsTab": "Projects",
+          "text.links.navigationLabel": "My profiles",
+          "cards.telegram.label": "START HERE",
+          "cards.telegram.description": "Ideas, suggestions, or just a hello.",
+          "cards.x.description": "Short thoughts and observations.",
+          "cards.github.description": "My projects and code.",
+          "cards.veil.label": "ANDROID",
+          "cards.veil.tagline": "– Connect on your terms.",
+          "cards.veil.description": "Routes TCP traffic from selected apps and websites through Tor.",
+          "contact.title": "Something to discuss?",
+          "contact.description": "For proposals and collaborations.",
+          "contact.label": "Get in touch",
+          "text.footer.note": "Thanks for being here",
+          "text.share.title": "Share this page",
+          "text.share.close": "Close",
+          "text.share.qrLabel": "QR code for this page",
+          "text.share.addressLabel": "Page address",
+          "text.share.copy": "Copy link",
+          "contact.subject": "Subject",
+          "contact.body": "Message",
+          "text.share.qrUnavailable": "The QR code is unavailable. You can still copy the link.",
+          "text.share.offline": "The QR code and link appear when you open this page at a web address.",
+          "text.share.copyManually": "Copy the selected link manually.",
+          "text.share.copied": "Link copied"
+        },
+        "ru": {
+          "text.meta.description": "Gimmie Filjy – мои соцсети, контент и способы связаться. Всё важное в одном месте.",
+          "text.meta.shareTitle": "Gimmie Filjy – все ссылки",
+          "text.meta.shareDescription": "Мои соцсети и всё самое важное в одном месте.",
+          "text.meta.title": "Gimmie Filjy – все ссылки",
+          "text.header.profileLink": "К профилю Gimmie Filjy",
+          "text.header.note": "ЛИЧНОЕ ПРОСТРАНСТВО",
+          "text.header.languageLabel": "Язык страницы",
+          "text.header.languageAuto": "Язык браузера",
+          "text.share.button": "Поделиться страницей",
+          "text.cover.note": "ЛИЧНОЕ ПРОСТРАНСТВО",
+          "text.cover.caption": "НЕМНОГО БОЛЬШЕ.\nНЕМНОГО БЛИЖЕ.",
+          "bio": "Здесь чуть больше меня.\nРад, что ты заглянул.",
+          "text.profile.signature": "«Добро пожаловать»",
+          "text.links.eyebrow": "ОСТАЁМСЯ НА СВЯЗИ",
+          "text.links.heading": "Все мои ссылки.",
+          "text.links.headingAccent": "Одно место.",
+          "intro": "Соцсети, контент и немного личного.\nВыбирай, где увидимся.",
+          "text.links.tabsLabel": "Разделы ссылок",
+          "text.links.socialTab": "Соцсети",
+          "text.links.projectsTab": "Проекты",
+          "text.links.navigationLabel": "Мои профили",
+          "cards.telegram.label": "НАЧНЁМ ОТСЮДА",
+          "cards.telegram.description": "Идеи, предложения или просто привет.",
+          "cards.x.description": "Короткие мысли и наблюдения.",
+          "cards.github.description": "Мои проекты и код.",
+          "cards.veil.label": "ANDROID",
+          "cards.veil.tagline": "– Подключайся на своих условиях.",
+          "cards.veil.description": "Направляет TCP-трафик выбранных приложений и сайтов через Tor.",
+          "contact.title": "Есть что обсудить?",
+          "contact.description": "Для предложений и совместных проектов.",
+          "contact.label": "Написать мне",
+          "text.footer.note": "Спасибо, что ты здесь",
+          "text.share.title": "Поделиться страницей",
+          "text.share.close": "Закрыть",
+          "text.share.qrLabel": "QR-код страницы",
+          "text.share.addressLabel": "Адрес страницы",
+          "text.share.copy": "Скопировать ссылку",
+          "contact.subject": "Тема",
+          "contact.body": "Текст",
+          "text.share.qrUnavailable": "QR-код недоступен. Ссылку можно скопировать.",
+          "text.share.offline": "QR-код и ссылка появятся, когда страница будет открыта по веб-адресу.",
+          "text.share.copyManually": "Нажми Ctrl+C или скопируй выделенную ссылку вручную.",
+          "text.share.copied": "Ссылка скопирована"
+        },
+        "zh-Hans": {
+          "text.meta.description": "Gimmie Filjy 的社交账号、分享内容和联系方式，都在这里。",
+          "text.meta.shareTitle": "Gimmie Filjy – 我的链接",
+          "text.meta.shareDescription": "我的社交账号和重要内容，都在这里。",
+          "text.meta.title": "Gimmie Filjy – 我的链接",
+          "text.header.profileLink": "前往 Gimmie Filjy 的个人主页",
+          "text.header.note": "个人空间",
+          "text.header.languageLabel": "页面语言",
+          "text.header.languageAuto": "跟随浏览器语言",
+          "text.share.button": "分享此页面",
+          "text.cover.note": "个人空间",
+          "text.cover.caption": "多了解一点。\n再靠近一点。",
+          "bio": "这里可以多了解我一点。\n很高兴你来看看。",
+          "text.profile.signature": "欢迎来访",
+          "text.links.eyebrow": "保持联系",
+          "text.links.heading": "我的所有链接。",
+          "text.links.headingAccent": "都在这里。",
+          "intro": "社交账号、分享的内容，还有一点关于我。\n选个地方见吧。",
+          "text.links.tabsLabel": "链接分类",
+          "text.links.socialTab": "社交平台",
+          "text.links.projectsTab": "项目",
+          "text.links.navigationLabel": "我的社交账号",
+          "cards.telegram.label": "从这里开始",
+          "cards.telegram.description": "聊聊想法、提个建议，或者打声招呼。",
+          "cards.x.description": "随想与见闻。",
+          "cards.github.description": "我的项目和代码。",
+          "cards.veil.label": "Android 应用",
+          "cards.veil.tagline": "– 按自己的方式连接。",
+          "cards.veil.description": "通过 Tor 网络转发指定应用和网站的 TCP 流量。",
+          "contact.title": "有什么想聊的吗？",
+          "contact.description": "欢迎提出建议或洽谈合作。",
+          "contact.label": "联系我",
+          "text.footer.note": "谢谢你来这里",
+          "text.share.title": "分享此页面",
+          "text.share.close": "关闭",
+          "text.share.qrLabel": "此页面的二维码",
+          "text.share.addressLabel": "页面网址",
+          "text.share.copy": "复制链接",
+          "contact.subject": "主题",
+          "contact.body": "正文",
+          "text.share.qrUnavailable": "二维码暂不可用，你仍可复制链接。",
+          "text.share.offline": "通过网址打开此页面后，即可查看二维码和分享链接。",
+          "text.share.copyManually": "请手动复制选中的链接。",
+          "text.share.copied": "链接已复制"
+        },
+        "ja": {
+          "text.meta.description": "Gimmie Filjy のSNS、投稿、連絡先をまとめたページです。",
+          "text.meta.shareTitle": "Gimmie Filjy – リンク集",
+          "text.meta.shareDescription": "私のSNSや大切な情報を、ひとつの場所にまとめました。",
+          "text.meta.title": "Gimmie Filjy – リンク集",
+          "text.header.profileLink": "Gimmie Filjy のプロフィールへ",
+          "text.header.note": "パーソナルスペース",
+          "text.header.languageLabel": "ページの言語",
+          "text.header.languageAuto": "ブラウザーの言語",
+          "text.share.button": "このページを共有",
+          "text.cover.note": "パーソナルスペース",
+          "text.cover.caption": "もう少し知って。\nもう少し近くに。",
+          "bio": "ここでは、私のことをもう少し。\n見に来てくれてうれしいです。",
+          "text.profile.signature": "ようこそ",
+          "text.links.eyebrow": "つながろう",
+          "text.links.heading": "私のリンク集。",
+          "text.links.headingAccent": "ここにひとまとめ。",
+          "intro": "SNSや投稿、私のことを少し。\n好きな場所で会いましょう。",
+          "text.links.tabsLabel": "リンクのカテゴリ",
+          "text.links.socialTab": "SNS",
+          "text.links.projectsTab": "プロジェクト",
+          "text.links.navigationLabel": "私のアカウント",
+          "cards.telegram.label": "まずはこちらから",
+          "cards.telegram.description": "アイデアや提案、ちょっとした挨拶も歓迎です。",
+          "cards.x.description": "ちょっとした考えや日々の気づき。",
+          "cards.github.description": "私のプロジェクトとコード。",
+          "cards.veil.label": "Android アプリ",
+          "cards.veil.tagline": "– 自分のやり方でつながろう。",
+          "cards.veil.description": "選んだアプリやウェブサイトの TCP 通信を Tor 経由でルーティングします。",
+          "contact.title": "何か話したいことはありますか？",
+          "contact.description": "ご提案や共同プロジェクトのご相談はこちら。",
+          "contact.label": "連絡する",
+          "text.footer.note": "来てくれてありがとう",
+          "text.share.title": "このページを共有",
+          "text.share.close": "閉じる",
+          "text.share.qrLabel": "このページのQRコード",
+          "text.share.addressLabel": "ページのアドレス",
+          "text.share.copy": "リンクをコピー",
+          "contact.subject": "件名",
+          "contact.body": "本文",
+          "text.share.qrUnavailable": "QRコードは表示できません。リンクはコピーできます。",
+          "text.share.offline": "ウェブアドレスからページを開くと、QRコードと共有リンクが表示されます。",
+          "text.share.copyManually": "選択されたリンクを手動でコピーしてください。",
+          "text.share.copied": "リンクをコピーしました"
+        }
+      }
+    </script>
+  </body>
+</html>
